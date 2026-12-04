@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** |Raga Sree v | **Reg. No.:** |26018781 |
+| **Name:** |Raga Sree V | **Reg. No.:** |26018781 |
 |---|---|---|---|
 
 ---
